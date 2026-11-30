@@ -1,0 +1,1 @@
+I updated the coffee machine's firmware at 4:47pm. It now only brews decaf, and the rollback needs a password nobody remembers.
